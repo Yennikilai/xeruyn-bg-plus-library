@@ -1,0 +1,28 @@
+{
+ "namespace_rule": "新增BG-A01=都市高层科技公寓；原居家科技工作室用 OriginalStudio/Y01 等独立命名空间，不得覆盖或重命名",
+ "asset_id_scheme": "BG-A01-S001 / BG-C06-L001 / BG-D02-E001 / BG-G03-V001 / BG-H03-C001",
+ "status_vocab": [
+  "Direction Approved",
+  "Reference Collected",
+  "Implementation Planned",
+  "Candidate",
+  "Tested",
+  "Approved",
+  "Final",
+  "Superseded"
+ ],
+ "approval_required": [
+  "付费素材",
+  "外部平台积分",
+  "订阅",
+  "上传私人资产",
+  "修改人物母版或品牌资产",
+  "覆盖已批准背景",
+  "删除历史素材",
+  "重大方向变更",
+  "标记Final",
+  "对外发布"
+ ],
+ "spec_source": "BG_Plus_Creative_Scene_Library_v2.1.md sha256 d50139da22721414ea6c7c689ae09ee637a63eb4ae8eea01d942d21f83159fa0",
+ "version": "v2.1-data-sync"
+}

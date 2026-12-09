@@ -1,0 +1,79 @@
+[
+  {
+    "id": "N01",
+    "file": "N01_Original.png",
+    "space_url": "https://chatgpt.com/space/file/libfile_46204d97910c8191b4d7c1093d8a9ee9",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "bd2e3ba2e56e64f3c32ec90b3c6dafb012cd4f7d0ec74223b313b56486b221f8",
+    "bytes": 2095047
+  },
+  {
+    "id": "N02",
+    "file": "N02_Original.png",
+    "space_url": "https://chatgpt.com/space/file/libfile_6c38dacd4a1081918712f2abadfc0a9a",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "f2b62fa7ea7e9173c29f357a5a006f7177c36534217eb842abe04232aca15c98",
+    "bytes": 2256468
+  },
+  {
+    "id": "N03",
+    "file": "N03_Original.png",
+    "space_url": "https://chatgpt.com/space/file/libfile_f08471baa45c8191bb893ce3d0f92e4d",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "b7d08bdab45ec789658422a49755b7e3f9964e7e3ddab32a71d6111cf2131a53",
+    "bytes": 2045073
+  },
+  {
+    "id": "N04",
+    "file": "N04_Original.png",
+    "space_url": "https://chatgpt.com/space/file/libfile_c1b8eb6f1964819198cd7821b082f5fe",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "dbd9c03be28557f6074aca678285fffbe9b342d1ff0ee4f1703d067ed039bfad",
+    "bytes": 2165236
+  },
+  {
+    "id": "Y06",
+    "file": "Y06_Original.png",
+    "space_url": "https://chatgpt.com/space/file/libfile_618b85bdbbfc819181e2fe076cc08251",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "84b553a91f4369a0cc071bb67d517ff9e0f9ee8e75ac79b7b24a73964195ed35",
+    "bytes": 2269823
+  },
+  {
+    "id": "Y01",
+    "file": "Y01_Original.png",
+    "space_url": "https://chatgpt.com/space/file/libfile_aa1a0c7562ac8191a129db0929477b74",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "dbd8a8f205743c864881aeb3b5c85b32b37e797285e0141cfff4b09c113392b4",
+    "bytes": 2494925
+  },
+  {
+    "id": "DayHorizontalReference",
+    "file": "DayHorizontalReference_Original.png",
+    "space_url": "https://chatgpt.com/space/file/libfile_3cfeed1b1ea881919dd838248b957e66",
+    "pixels": [
+      1672,
+      941
+    ],
+    "sha256": "5b323f3febfc0d85c33fd37a81cb27c6116e3f3f7df719dc15111482eb88619f",
+    "bytes": 2335402
+  }
+]

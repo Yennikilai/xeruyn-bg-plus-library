@@ -1,0 +1,89 @@
+{
+ "note": "以下为 v2.1 §32 的可执行近似，标注 assumption 的为工程假设，待实际空间制作后修正",
+ "real_track_excluded": {
+  "A": [
+   "BG-A09",
+   "BG-A10",
+   "BG-A11",
+   "BG-A12"
+  ],
+  "D": [
+   "BG-D06",
+   "BG-D07",
+   "BG-D08",
+   "BG-D09",
+   "BG-D10",
+   "BG-D11",
+   "BG-D12"
+  ],
+  "G_concept": [
+   "BG-G14"
+  ],
+  "F_concept_hardware": [
+   "BG-F06",
+   "BG-F07",
+   "BG-F10"
+  ]
+ },
+ "requires": [
+  {
+   "if": "BG-D02",
+   "needs_any_of": [
+    "BG-A01",
+    "BG-A05",
+    "BG-A07",
+    "BG-A08"
+   ],
+   "reason": "雨滴需要窗户/玻璃结构",
+   "assumption": true
+  },
+  {
+   "if": "BG-D03",
+   "needs_any_of": [
+    "BG-A01",
+    "BG-A05",
+    "BG-A07",
+    "BG-A08",
+    "BG-E04"
+   ],
+   "reason": "车流需要城市窗景",
+   "assumption": true
+  },
+  {
+   "if": "BG-D01",
+   "needs_any_prefix": [
+    "BG-F",
+    "BG-G"
+   ],
+   "reason": "屏幕反射需要显示器与反射表面"
+  },
+  {
+   "if": "BG-E04",
+   "needs_any_of": [
+    "BG-A01",
+    "BG-A05",
+    "BG-A07",
+    "BG-A08",
+    "BG-A09"
+   ],
+   "reason": "全景窗景需要窗景空间",
+   "assumption": true
+  }
+ ],
+ "flags": {
+  "BG-D11": "重力异常不得直接扭曲AF-001正式母图",
+  "BG-B09": "背景动漫化不得使AF-001卡通化",
+  "BG-F06": "概念硬件，不得冒充真实产品",
+  "BG-F07": "概念硬件，不得冒充真实产品",
+  "BG-F10": "概念硬件，不得冒充真实产品",
+  "BG-C12": "创意灯光，禁止高频闪烁",
+  "BG-C11": "创意灯光，禁止高频闪烁",
+  "BG-C08": "创意灯光，禁止高频闪烁"
+ },
+ "framing_rules": [
+  "头肩特写(V01)不得依赖画面外桌面互动",
+  "环境光不得严重影响人物辨识度",
+  "微缩世界须明确人物与物件比例",
+  "不兼容组合自动排除或提出独立制作方案"
+ ]
+}

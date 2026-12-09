@@ -1,0 +1,375 @@
+[
+ {
+  "id": "BG-H01",
+  "zh": "巨型AI工作室",
+  "en": "Giant AI Studio",
+  "modules": [
+   "BG-A11",
+   "BG-B10",
+   "BG-D12",
+   "BG-E06",
+   "BG-F07",
+   "BG-G14"
+  ],
+  "q14_links": [
+   "T07",
+   "D04",
+   "L08",
+   "M10"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "破屏爆发文字",
+   "软件界面动态展示",
+   "巨型科技物件",
+   "无限缩放穿越"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H02",
+  "zh": "来自未来的科技博主",
+  "en": "Technology Creator from the Future",
+  "modules": [
+   "BG-A09",
+   "BG-B05",
+   "BG-C12",
+   "BG-E04",
+   "BG-F06",
+   "BG-G09"
+  ],
+  "q14_links": [
+   "T15",
+   "D21",
+   "L10",
+   "M21"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "透明折射文字",
+   "科技进化时间轴",
+   "数字空间传送门",
+   "视觉隐喻转场"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H03",
+  "zh": "桌面AI微型工厂",
+  "en": "Desktop AI Miniature Factory",
+  "modules": [
+   "BG-A04",
+   "BG-B08",
+   "BG-D06",
+   "BG-D07",
+   "BG-E07",
+   "BG-G05"
+  ],
+  "q14_links": [
+   "T16",
+   "D08",
+   "L07",
+   "M16"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "文字变成物体",
+   "微缩科技世界",
+   "微缩人物世界",
+   "连锁反应动效"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H04",
+  "zh": "过去与未来两个世界",
+  "en": "Past and Future Dual Reality",
+  "modules": [
+   "BG-A01",
+   "BG-B04",
+   "BG-D10",
+   "BG-E08",
+   "BG-F08",
+   "BG-G10"
+  ],
+  "q14_links": [
+   "T21",
+   "D05",
+   "L15",
+   "M18"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "现实空间文字",
+   "实验结果对比",
+   "双世界对比",
+   "现实切换揭幕"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H05",
+  "zh": "AI黑箱实验室",
+  "en": "AI Black Box Laboratory",
+  "modules": [
+   "BG-A10",
+   "BG-B03",
+   "BG-C10",
+   "BG-D12",
+   "BG-F09",
+   "BG-G07"
+  ],
+  "q14_links": [
+   "T20",
+   "D16",
+   "L02",
+   "M20"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "扫描揭秘文字",
+   "互动决策树",
+   "人物前方悬浮",
+   "悬念逐层揭秘"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H06",
+  "zh": "芯片内部口播",
+  "en": "Inside the Microchip",
+  "modules": [
+   "BG-A11",
+   "BG-B10",
+   "BG-C06",
+   "BG-D08",
+   "BG-E05",
+   "BG-G09"
+  ],
+  "q14_links": [
+   "T13",
+   "D20",
+   "L07",
+   "M10"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "数字解码文字",
+   "微观技术世界",
+   "微缩人物世界",
+   "无限缩放穿越"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H07",
+  "zh": "AI游戏任务世界",
+  "en": "AI Quest World",
+  "modules": [
+   "BG-A12",
+   "BG-B09",
+   "BG-D10",
+   "BG-E07",
+   "BG-G12"
+  ],
+  "q14_links": [
+   "T13",
+   "D17",
+   "L14",
+   "M19"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "数字解码文字",
+   "游戏任务成就系统",
+   "动态漫画分镜",
+   "声音响应动效"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H08",
+  "zh": "失去重力的工作室",
+  "en": "Zero-Gravity Studio",
+  "modules": [
+   "BG-A05",
+   "BG-B10",
+   "BG-C07",
+   "BG-D11",
+   "BG-E09"
+  ],
+  "q14_links": [
+   "T03",
+   "D18",
+   "L12",
+   "M15"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "空间立体文字",
+   "超现实视觉隐喻",
+   "环绕信息空间",
+   "重力反转"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H09",
+  "zh": "真人进入漫画世界",
+  "en": "Real Person in a Comic World",
+  "modules": [
+   "BG-A05",
+   "BG-B07",
+   "BG-B09",
+   "BG-D10",
+   "BG-E10"
+  ],
+  "q14_links": [
+   "T17",
+   "D09",
+   "L14",
+   "M12"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "漫画冲击文字",
+   "混合媒介拼贴",
+   "动态漫画分镜",
+   "撕纸揭幕转场"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H10",
+  "zh": "房间背后的数字宇宙",
+  "en": "Digital Universe Behind the Room",
+  "modules": [
+   "BG-A12",
+   "BG-B10",
+   "BG-D12",
+   "BG-E10",
+   "BG-G14"
+  ],
+  "q14_links": [
+   "T19",
+   "D18",
+   "L19",
+   "M20"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "无限透视文字",
+   "超现实视觉隐喻",
+   "折叠空间场景",
+   "悬念逐层揭秘"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H11",
+  "zh": "雨夜科技随想",
+  "en": "Rainy Night Technology Reflections",
+  "modules": [
+   "BG-A01",
+   "BG-B01",
+   "BG-C05",
+   "BG-D02",
+   "BG-D03",
+   "BG-E04",
+   "BG-F01"
+  ],
+  "q14_links": [
+   "T02",
+   "D05",
+   "L06",
+   "M01"
+  ],
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": null,
+  "q14_link_names": [
+   "轻科技发光文字",
+   "实验结果对比",
+   "口播与动态图形交替",
+   "自然轻动态"
+  ],
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": true
+ },
+ {
+  "id": "BG-H12",
+  "zh": "人类与AI共生空间",
+  "en": "Human-AI Coexistence Space",
+  "modules": [
+   "BG-A06",
+   "BG-B05",
+   "BG-C01",
+   "BG-D04",
+   "BG-E09",
+   "BG-F06",
+   "BG-G09"
+  ],
+  "q14_links": null,
+  "track": "creative",
+  "status": "direction_approved",
+  "asset_status": "not_produced",
+  "fixed_combo": false,
+  "use_cases": "人机协作、未来生活及科技哲学",
+  "concept": "自然植物与未来科技共同构成生活及工作环境",
+  "q14_note": "v2.1 原文与用户任务书均未给出H12的Q14联动；保持空，不臆造。v2.1§35：仅引用Q14资产ID，不建独立联动库。",
+  "q14_verified_against": "Q14 Plus Visual Catalog v2.0 (79 directions)",
+  "q14_verified_in_catalog": null
+ }
+]
