@@ -83,7 +83,21 @@ def dual(f):
     fade = min(1, max(0, (f/N - 0.82)/0.14))
     return g04(f, base=g01(f), end=0.6, fade=fade)
 
-SCENES = {"BG-G01_Y06_DualScreen": (dual, "G01"), "BG-G01_Y06_Timeline": (g01, "G01"), "BG-G04_Y06_CodeTyping": (g04, "G04"), "BG-D05_N01_FanSpin": (d05, "D05")}
+def spin(out, cx, cy, f, k=0, ring=19, half=34):
+    yy, xx = np.mgrid[cy-half:cy+half, cx-half:cx+half].astype(np.float32)
+    dx, dy = xx-cx, yy-cy
+    r = np.hypot(dx,dy); th = np.arctan2(dy,dx)
+    rg = np.exp(-((r-ring)/6)**2)
+    sp = np.cos(th - 2*math.pi*(f/N*12) - k*1.3)
+    patch = out[cy-half:cy+half, cx-half:cx+half] * (1 + 0.4*sp*rg)[...,None]
+    out[cy-half:cy+half, cx-half:cx+half] = screen(np.clip(patch,0,255), (np.clip(sp,0,1)**4*rg)[...,None]*np.float32([120,90,200]))
+    return out
+
+def triple(f):
+    fade = max(min(1, max(0, (f/N - 0.82)/0.14)), max(0, 1 - f/(N*0.04)))
+    return spin(g04(f, base=g01(f), end=0.6, fade=fade), 515, 700, f)
+
+SCENES = {"BG-G01_Y06_DualScreenFan": (triple, "G01"), "BG-G01_Y06_DualScreen": (dual, "G01"), "BG-G01_Y06_Timeline": (g01, "G01"), "BG-G04_Y06_CodeTyping": (g04, "G04"), "BG-D05_N01_FanSpin": (d05, "D05")}
 
 def main():
     preview = "--preview" in sys.argv
