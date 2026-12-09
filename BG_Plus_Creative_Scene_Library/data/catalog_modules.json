@@ -1,0 +1,686 @@
+{
+ "A": [
+  {
+   "id": "BG-A01",
+   "zh": "都市高层科技公寓",
+   "en": "Urban High-Rise Technology Apartment",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A02",
+   "zh": "私人 AI 研究室",
+   "en": "Private AI Research Lab",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A03",
+   "zh": "智慧科技书房",
+   "en": "Intelligent Technology Library",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A04",
+   "zh": "科技创客实验工坊",
+   "en": "Technology Maker Workshop",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A05",
+   "zh": "Loft 创意科技工作室",
+   "en": "Creative Technology Loft",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A06",
+   "zh": "自然生态科技空间",
+   "en": "Biophilic Technology Workspace",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A07",
+   "zh": "智能生活客厅",
+   "en": "Smart Living Room",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A08",
+   "zh": "科技创意咖啡馆",
+   "en": "Technology Creative Cafe",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A09",
+   "zh": "未来太空观测室",
+   "en": "Futuristic Space Observation Lounge",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A10",
+   "zh": "地下 AI 指挥中心",
+   "en": "Underground AI Command Center",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A11",
+   "zh": "电脑内部微观世界",
+   "en": "Microscopic Computer World",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-A12",
+   "zh": "无限数字知识空间",
+   "en": "Infinite Digital Knowledge Space",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  }
+ ],
+ "B": [
+  {
+   "id": "BG-B01",
+   "zh": "自然生活纪实",
+   "en": "Natural Documentary Realism",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B02",
+   "zh": "银白极简科技",
+   "en": "Silver-White Minimal Technology",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B03",
+   "zh": "曜石黑高级科技",
+   "en": "Obsidian Luxury Technology",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B04",
+   "zh": "复古未来主义",
+   "en": "Retrofuturism",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B05",
+   "zh": "有机未来科技",
+   "en": "Organic Futurism",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B06",
+   "zh": "工业硬核科技",
+   "en": "Industrial Hard-Tech",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B07",
+   "zh": "混合媒介艺术空间",
+   "en": "Mixed Media Art Environment",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B08",
+   "zh": "3D微缩玩具世界",
+   "en": "3D Miniature Toy World",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B09",
+   "zh": "二次元科技空间",
+   "en": "Anime Technology Environment",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  },
+  {
+   "id": "BG-B10",
+   "zh": "超现实科技艺术",
+   "en": "Surreal Technology Art",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "af001_style": "realistic_default"
+  }
+ ],
+ "C": [
+  {
+   "id": "BG-C01",
+   "zh": "清晨柔和日光",
+   "en": "Soft Morning Daylight",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C02",
+   "zh": "明亮午间自然光",
+   "en": "Bright Midday Natural Light",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C03",
+   "zh": "黄金时刻暖光",
+   "en": "Golden Hour Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C04",
+   "zh": "蓝调黄昏",
+   "en": "Blue Hour Twilight",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C05",
+   "zh": "雨天漫射柔光",
+   "en": "Rainy Day Diffused Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C06",
+   "zh": "智慧银淡紫科技光",
+   "en": "Silver Lavender Technology Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C07",
+   "zh": "青蓝暖橙电影光",
+   "en": "Cinematic Teal and Orange Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C08",
+   "zh": "深红银白实验光",
+   "en": "Crimson and Silver Laboratory Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C09",
+   "zh": "翡翠绿智慧光",
+   "en": "Emerald Intelligence Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C10",
+   "zh": "电脑屏幕主光",
+   "en": "Monitor-Driven Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C11",
+   "zh": "虹彩折射光",
+   "en": "Iridescent Refractive Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-C12",
+   "zh": "极光能量氛围",
+   "en": "Aurora Energy Lighting",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  }
+ ],
+ "D": [
+  {
+   "id": "BG-D01",
+   "zh": "屏幕同步环境反射",
+   "en": "Screen-Synchronized Environmental Reflections",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D02",
+   "zh": "窗外雨滴动态",
+   "en": "Animated Window Raindrops",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D03",
+   "zh": "都市车流与城市夜景",
+   "en": "Urban Traffic and Night Skyline",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D04",
+   "zh": "自然日光移动",
+   "en": "Moving Natural Sunlight",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D05",
+   "zh": "真实硬件运行",
+   "en": "Running Computer Hardware",
+   "track": "real",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D06",
+   "zh": "桌面AI吉祥物互动",
+   "en": "Desktop AI Mascot Interaction",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D07",
+   "zh": "机器人自动工作",
+   "en": "Autonomous Robot Activity",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D08",
+   "zh": "环境神经光路传导",
+   "en": "Environmental Neural Light Flow",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D09",
+   "zh": "日夜时间流转",
+   "en": "Day-to-Night Environmental Transition",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D10",
+   "zh": "现实空间数字化",
+   "en": "Reality-to-Digital Transformation",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D11",
+   "zh": "环境重力异常",
+   "en": "Environmental Gravity Anomaly",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-D12",
+   "zh": "环境隐藏世界揭秘",
+   "en": "Hidden World Environmental Reveal",
+   "track": "creative",
+   "status": "design_approved_direction",
+   "asset_file": null
+  }
+ ],
+ "E": [
+  {
+   "id": "BG-E01",
+   "zh": "经典左右分区",
+   "en": "Classic Left-Right Composition",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E02",
+   "zh": "双屏环绕人物",
+   "en": "Dual-Monitor Surround Composition",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E03",
+   "zh": "斜角纵深工作区",
+   "en": "Diagonal Depth Composition",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E04",
+   "zh": "全景窗景口播",
+   "en": "Panoramic Window Talking Head",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E05",
+   "zh": "深纵向科技空间",
+   "en": "Deep Technology Space",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E06",
+   "zh": "巨型设备陪衬",
+   "en": "Oversized Device Composition",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E07",
+   "zh": "盒中科技工作室",
+   "en": "Boxed Technology Studio",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E08",
+   "zh": "现实与未来双空间",
+   "en": "Reality-Future Dual Space",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E09",
+   "zh": "环形沉浸工作区",
+   "en": "Circular Immersive Workspace",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-E10",
+   "zh": "多层空间揭幕",
+   "en": "Layered Spatial Reveal",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  }
+ ],
+ "F": [
+  {
+   "id": "BG-F01",
+   "zh": "经典双屏透明主机",
+   "en": "Classic Dual Monitors and Glass PC",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-F02",
+   "zh": "超宽曲面工作站",
+   "en": "Curved Ultrawide Workstation",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-F03",
+   "zh": "横竖屏组合",
+   "en": "Landscape and Portrait Monitor Setup",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-F04",
+   "zh": "三屏AI研发工作站",
+   "en": "Triple-Monitor AI Workstation",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-F05",
+   "zh": "上下堆叠显示器",
+   "en": "Vertically Stacked Monitors",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-F06",
+   "zh": "透明未来显示器",
+   "en": "Transparent Futuristic Display",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "concept_hardware": true,
+   "note": "概念硬件，不得冒充真实产品"
+  },
+  {
+   "id": "BG-F07",
+   "zh": "沉浸式巨型显示墙",
+   "en": "Immersive Display Wall",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "concept_hardware": true,
+   "note": "概念硬件，不得冒充真实产品"
+  },
+  {
+   "id": "BG-F08",
+   "zh": "复古与现代电脑组合",
+   "en": "Retro-Modern Computer Setup",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-F09",
+   "zh": "AI算力服务器工作区",
+   "en": "AI Computing Server Workspace",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null
+  },
+  {
+   "id": "BG-F10",
+   "zh": "空间计算全息终端",
+   "en": "Spatial Computing Holographic Terminal",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "concept_hardware": true,
+   "note": "概念硬件，不得冒充真实产品"
+  }
+ ],
+ "G": [
+  {
+   "id": "BG-G01",
+   "zh": "视频剪辑时间轴",
+   "en": "Video Editing Timeline",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G02",
+   "zh": "Motion Graphics制作",
+   "en": "Motion Graphics Workspace",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G03",
+   "zh": "AI实时对话",
+   "en": "Live AI Conversation",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G04",
+   "zh": "程序代码实时运行",
+   "en": "Live Code and Terminal Execution",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G05",
+   "zh": "AI Agent自动化流程",
+   "en": "AI Agent Automation Workflow",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G06",
+   "zh": "3D模型实时渲染",
+   "en": "Real-Time 3D Rendering",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G07",
+   "zh": "真实实验数据看板",
+   "en": "Real Experiment Analytics Dashboard",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G08",
+   "zh": "AI图像生成过程",
+   "en": "AI Image Generation Workflow",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G09",
+   "zh": "神经网络数据传导",
+   "en": "Neural Network Data Flow",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G10",
+   "zh": "多模型同步对比",
+   "en": "Multi-Model Comparison",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G11",
+   "zh": "AI Agent任务控制台",
+   "en": "AI Agent Mission Control Dashboard",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G12",
+   "zh": "游戏化科技任务界面",
+   "en": "Gamified Technology Task Interface",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G13",
+   "zh": "原创动态科技艺术",
+   "en": "Original Dynamic Technology Art",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  },
+  {
+   "id": "BG-G14",
+   "zh": "数字世界入口",
+   "en": "Digital World Portal",
+   "track": "both",
+   "status": "design_approved_direction",
+   "asset_file": null,
+   "screen_rule": "优先真实录屏；模拟UI须标注为示意；不得伪造数据或显示私人信息"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "source": "N02_Original.png",
+ "size": [
+  941,
+  1672
+ ],
+ "method": "手工目测四边形，非自动检测；trial",
+ "masks": {
+  "screen_left": {
+   "quad_px": [
+    [
+     8,
+     610
+    ],
+    [
+     297,
+     653
+    ],
+    [
+     297,
+     860
+    ],
+    [
+     24,
+     882
+    ]
+   ],
+   "file": "masks/trial/N02_screen_left_mask_trial.png",
+   "sha256": "263815529158a68cff37e997f32de899cc6d2b5addf66fd5e0955bcec11278ff"
+  },
+  "screen_right": {
+   "quad_px": [
+    [
+     305,
+     655
+    ],
+    [
+     540,
+     667
+    ],
+    [
+     540,
+     843
+    ],
+    [
+     305,
+     860
+    ]
+   ],
+   "file": "masks/trial/N02_screen_right_mask_trial.png",
+   "sha256": "d26552ebb91ba1d3a07efb937f82dce66365c02be3f80beddb93d9e6b0f0891a"
+  }
+ },
+ "status": "trial; 未验收；椅背遮挡层、桌面与机箱反射层未做"
+}

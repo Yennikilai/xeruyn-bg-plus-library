@@ -1,0 +1,122 @@
+[
+ {
+  "id": "Y01",
+  "zh": "日间自然科技版",
+  "en": "Natural Daylight Technology Studio",
+  "visual_direction_approved": true,
+  "files_verified": true,
+  "sha256": "dbd8a8f205743c864881aeb3b5c85b32b37e797285e0141cfff4b09c113392b4",
+  "filename": "Y01_Original.png",
+  "handoff_relative_path": "P05/Y01_Original.png",
+  "bytes": 2494925,
+  "width": 941,
+  "height": 1672,
+  "sha256_matches_register": true,
+  "status": "visual_direction_approved; NOT final; technical acceptance pending",
+  "needs": [
+   "原生分辨率仅941x1672，低于1080x1920，需放大/重制后才可做1080p交付",
+   "显示器遮罩/图层/座椅遮挡未制作",
+   "空间一致性（多机位）未验收"
+  ]
+ },
+ {
+  "id": "Y06",
+  "zh": "明亮银白科技版",
+  "en": "Bright Silver-White Technology Studio",
+  "visual_direction_approved": true,
+  "files_verified": true,
+  "sha256": "84b553a91f4369a0cc071bb67d517ff9e0f9ee8e75ac79b7b24a73964195ed35",
+  "filename": "Y06_Original.png",
+  "handoff_relative_path": "P05/Y06_Original.png",
+  "bytes": 2269823,
+  "width": 941,
+  "height": 1672,
+  "sha256_matches_register": true,
+  "status": "visual_direction_approved; NOT final; technical acceptance pending",
+  "needs": [
+   "原生分辨率仅941x1672，低于1080x1920，需放大/重制后才可做1080p交付",
+   "显示器遮罩/图层/座椅遮挡未制作",
+   "空间一致性（多机位）未验收"
+  ]
+ },
+ {
+  "id": "N01",
+  "zh": "淡紫暖光夜间版",
+  "en": "Lavender Warm Night Studio",
+  "visual_direction_approved": true,
+  "files_verified": true,
+  "sha256": "bd2e3ba2e56e64f3c32ec90b3c6dafb012cd4f7d0ec74223b313b56486b221f8",
+  "filename": "N01_Original.png",
+  "handoff_relative_path": "P05/N01_Original.png",
+  "bytes": 2095047,
+  "width": 941,
+  "height": 1672,
+  "sha256_matches_register": true,
+  "status": "visual_direction_approved; NOT final; technical acceptance pending",
+  "needs": [
+   "原生分辨率仅941x1672，低于1080x1920，需放大/重制后才可做1080p交付",
+   "显示器遮罩/图层/座椅遮挡未制作",
+   "空间一致性（多机位）未验收"
+  ]
+ },
+ {
+  "id": "N02",
+  "zh": "明亮银白夜间版",
+  "en": "Bright Silver-White Night Studio",
+  "visual_direction_approved": true,
+  "files_verified": true,
+  "sha256": "f2b62fa7ea7e9173c29f357a5a006f7177c36534217eb842abe04232aca15c98",
+  "filename": "N02_Original.png",
+  "handoff_relative_path": "P05/N02_Original.png",
+  "bytes": 2256468,
+  "width": 941,
+  "height": 1672,
+  "sha256_matches_register": true,
+  "status": "visual_direction_approved; NOT final; technical acceptance pending",
+  "needs": [
+   "原生分辨率仅941x1672，低于1080x1920，需放大/重制后才可做1080p交付",
+   "显示器遮罩/图层/座椅遮挡未制作",
+   "空间一致性（多机位）未验收"
+  ]
+ },
+ {
+  "id": "N03",
+  "zh": "冷暖电影科技夜间版",
+  "en": "Cinematic Cool-Warm Night Studio",
+  "visual_direction_approved": true,
+  "files_verified": true,
+  "sha256": "b7d08bdab45ec789658422a49755b7e3f9964e7e3ddab32a71d6111cf2131a53",
+  "filename": "N03_Original.png",
+  "handoff_relative_path": "P05/N03_Original.png",
+  "bytes": 2045073,
+  "width": 941,
+  "height": 1672,
+  "sha256_matches_register": true,
+  "status": "visual_direction_approved; NOT final; technical acceptance pending",
+  "needs": [
+   "原生分辨率仅941x1672，低于1080x1920，需放大/重制后才可做1080p交付",
+   "显示器遮罩/图层/座椅遮挡未制作",
+   "空间一致性（多机位）未验收"
+  ]
+ },
+ {
+  "id": "N04",
+  "zh": "都市夜景科技版",
+  "en": "Urban Skyline Night Studio",
+  "visual_direction_approved": true,
+  "files_verified": true,
+  "sha256": "dbd9c03be28557f6074aca678285fffbe9b342d1ff0ee4f1703d067ed039bfad",
+  "filename": "N04_Original.png",
+  "handoff_relative_path": "P05/N04_Original.png",
+  "bytes": 2165236,
+  "width": 941,
+  "height": 1672,
+  "sha256_matches_register": true,
+  "status": "visual_direction_approved; NOT final; technical acceptance pending",
+  "needs": [
+   "原生分辨率仅941x1672，低于1080x1920，需放大/重制后才可做1080p交付",
+   "显示器遮罩/图层/座椅遮挡未制作",
+   "空间一致性（多机位）未验收"
+  ]
+ }
+]

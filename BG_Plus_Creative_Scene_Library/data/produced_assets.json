@@ -1,0 +1,192 @@
+[
+ {
+  "scene": "N01",
+  "path": "studio_loops/N01/N01_Loop_1080x1920_Candidate01.mp4",
+  "bytes": 609176,
+  "sha256": "4948cac78e0e1b46abdf9c2bc56a6120c1ec5bbfa896535343b7cb4026aa9529",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "N02",
+  "path": "studio_loops/N02/N02_Loop_1080x1920_Candidate01.mp4",
+  "bytes": 681833,
+  "sha256": "c5d510f89b350a86b317721e7ac44fde1e5be681eea884574537935d244d3900",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "N03",
+  "path": "studio_loops/N03/N03_Loop_1080x1920_Candidate01.mp4",
+  "bytes": 608816,
+  "sha256": "246eb1340c47567eb8127162ba7dd7cead9cb3ac9173c932430bf127f6cbedb8",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "N03",
+  "path": "studio_loops/N03/N03_Loop_2160x3840_Candidate01.mp4",
+  "bytes": 1232634,
+  "sha256": "d35fd0c03b651ed1b5cafb580c3d990a26bbfdf7f979bdc287a34e9f91c057b7",
+  "width": 2160,
+  "height": 3840,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "N04",
+  "path": "studio_loops/N04/N04_Loop_1080x1920_Candidate01.mp4",
+  "bytes": 658596,
+  "sha256": "c5bb356a89a6c6d811338d415be6fbc379c838c61c1a911d617d6457d1af8dce",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "Y01",
+  "path": "studio_loops/Y01/Y01_Loop_1080x1920_Candidate01.mp4",
+  "bytes": 815528,
+  "sha256": "2ab83c6af6ecedf0286a10e87ea0f7e8a1c50696409beea8a3d23beab15f9701",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "Y06",
+  "path": "studio_loops/Y06/Y06_Loop_1080x1920_Candidate01.mp4",
+  "bytes": 677829,
+  "sha256": "132f6dfdc7f65861fa91202cbf7f85814b81e16fa2361c813c3dfb07b03b36bd",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "Y06",
+  "path": "studio_loops/Y06/Y06_Loop_2160x3840_Candidate01.mp4",
+  "bytes": 1391868,
+  "sha256": "2c9c6a18ba6c84d0972be2a1440a0c142ef3d1ef227815c6e5d00da820619b30",
+  "width": 2160,
+  "height": 3840,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "Codex 2026-12-06 制作",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "BG-H11",
+  "path": "produced/H11/BG-H11_N04_Rain_1080x1920_Candidate_v001.mp4",
+  "bytes": 1791965,
+  "sha256": "d70f950f101363d144e98190449bc6cf4813a01739182cd5d186f6109c3c679f",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "本库 tools/render_h11_rain.py",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03",
+   "BG-D02"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "register_rows": 684,
+ "by_status": {
+  "Found": 682,
+  "Missing": 2
+ },
+ "by_claude_access": {
+  "InsideExistingD03Scope_ClaudeReadPending": 48,
+  "UnverifiedExternal": 2,
+  "Q14FolderGrantRequired_ClaudeReadPending": 226,
+  "SkillDiscoveryUnverified": 396,
+  "Missing": 2,
+  "ExternalSource_ClaudeReadUnverified": 10
+ },
+ "d03_copies_hash_verified": 48,
+ "q14_repo": "xeruyn-q14-library (read-granted this session)",
+ "q14_catalog_directions": 79,
+ "missing": [
+  "P07 BG Plus独立项目级CLAUDE.md",
+  "P04 逐轮设计访谈原始附件/导出（批准交接记录已找回，Q13待定）"
+ ],
+ "unverified": {
+  "P08 Skills 396条": "SkillDiscoveryUnverified，需在Claude Code会话实测发现/调用",
+  "P06 Q14 226条": "本会话已授权，尚未逐条哈希",
+  "外部10+2条": "ExternalSource/UnverifiedExternal，未验证"
+ }
+}
