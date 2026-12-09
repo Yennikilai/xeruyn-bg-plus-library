@@ -45,10 +45,11 @@ def g01(f):
 QUAD = [(248.5,621.5), (460,622.5), (459.5,798.5), (249,813.5)]
 CODE = ["def plan(topic):", "    steps = outline(topic)", "    for s in steps:", "        draft(s)", "    return review(steps)",
         "", "result = plan('demo')", "print('done')"]
-def g04(f):
+def g04(f, base=None, end=0.85, fade=0.0):
+    base = Y06 if base is None else base
     im = Image.new("RGB", (636, 552), (18,16,32)); d = ImageDraw.Draw(im)
     font = ImageFont.truetype(r"C:\Windows\Fonts\consola.ttf", 30)
-    left = int(sum(map(len, CODE)) * min(1, f/(N*0.85)))
+    left = int(sum(map(len, CODE)) * min(1, f/(N*end)))
     y = 40
     for i, line in enumerate(CODE):
         shown = line[:max(0,left)]
@@ -59,8 +60,9 @@ def g04(f):
         left -= len(line); y += 48
     d.text((22,510), "Illustrative code - not a real run", font=ImageFont.truetype(r"C:\Windows\Fonts\segoeui.ttf", 22), fill=(140,134,170))
     lay = cv2.resize(np.array(im).astype(np.float32), (424,368), interpolation=cv2.INTER_AREA)
+    lay = lay*(1-fade) + np.float32([18,16,32])*fade
     img, m = warp(lay, QUAD)
-    return Y06*(1-m) + img*m
+    return base*(1-m) + img*m
 
 # ---- D05: rotating light on the three visible PC fans in N01 ----
 FANS = [(587,733), (636,733), (708,733)]
@@ -77,7 +79,11 @@ def d05(f):
         out[y0:y1,x0:x1] = screen(np.clip(patch,0,255), (np.clip(spin,0,1)**4*ring)[...,None]*np.float32([120,90,200]))
     return out
 
-SCENES = {"BG-G01_Y06_Timeline": (g01, "G01"), "BG-G04_Y06_CodeTyping": (g04, "G04"), "BG-D05_N01_FanSpin": (d05, "D05")}
+def dual(f):
+    fade = min(1, max(0, (f/N - 0.82)/0.14))
+    return g04(f, base=g01(f), end=0.6, fade=fade)
+
+SCENES = {"BG-G01_Y06_DualScreen": (dual, "G01"), "BG-G01_Y06_Timeline": (g01, "G01"), "BG-G04_Y06_CodeTyping": (g04, "G04"), "BG-D05_N01_FanSpin": (d05, "D05")}
 
 def main():
     preview = "--preview" in sys.argv
@@ -87,7 +93,7 @@ def main():
             Image.fromarray(np.clip(fn(75),0,255).astype(np.uint8)).save(d/f"{code}.png"); continue
         out = ROOT/"produced"/code; out.mkdir(parents=True, exist_ok=True)
         dst = out/f"{name}_1080x1920_Candidate_v001.mp4"
-        if dst.exists(): raise SystemExit(f"exists, not overwriting: {dst}")
+        if dst.exists(): print("skip existing", dst.name); continue
         p = subprocess.Popen(["ffmpeg","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-",
             "-vf","scale=1080:1920:flags=lanczos","-c:v","libx264","-crf","18","-pix_fmt","yuv420p",str(dst)], stdin=subprocess.PIPE)
         for f in range(N): p.stdin.write(np.clip(fn(f),0,255).astype(np.uint8).tobytes())
