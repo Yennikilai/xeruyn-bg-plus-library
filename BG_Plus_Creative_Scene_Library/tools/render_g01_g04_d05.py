@@ -97,7 +97,25 @@ def triple(f):
     fade = max(min(1, max(0, (f/N - 0.82)/0.14)), max(0, 1 - f/(N*0.04)))
     return spin(g04(f, base=g01(f), end=0.6, fade=fade), 515, 700, f)
 
-SCENES = {"BG-G01_Y06_DualScreenFan": (triple, "G01"), "BG-G01_Y06_DualScreen": (dual, "G01"), "BG-G01_Y06_Timeline": (g01, "G01"), "BG-G04_Y06_CodeTyping": (g04, "G04"), "BG-D05_N01_FanSpin": (d05, "D05")}
+TAB = [(676,536), (774,536.5), (768,605), (662,605)]
+def tablet(out, f):
+    w, h = 408, 288
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    ph = 2*math.pi*f/N
+    base = np.float32([42,28,96]) + (np.float32([105,78,190]) - np.float32([42,28,96])) * (0.35 + 0.65*(1-yy/h))[...,None]
+    lay = base.copy()
+    for k,(amp,y0,sp,wd,col) in enumerate(((34,170,1,16,(215,190,255)), (22,195,2,12,(160,130,240)), (16,150,3,9,(190,160,255)))):
+        c = y0 + amp*np.sin(xx/w*2*math.pi*(1+k*0.5) + ph*sp + k)
+        a = np.exp(-((yy-c)/wd)**2)[...,None]
+        lay = lay*(1-0.7*a) + np.float32(col)*0.7*a
+    lay[:14] = np.float32([20,14,40])
+    img, m = warp(np.clip(lay,0,255), TAB)
+    return out*(1-m) + img*m
+
+def quad(f):
+    return tablet(triple(f), f)
+
+SCENES = {"BG-G01_Y06_DualScreenFanTablet": (quad, "G01"), "BG-G01_Y06_DualScreenFan": (triple, "G01"), "BG-G01_Y06_DualScreen": (dual, "G01"), "BG-G01_Y06_Timeline": (g01, "G01"), "BG-G04_Y06_CodeTyping": (g04, "G04"), "BG-D05_N01_FanSpin": (d05, "D05")}
 
 def main():
     preview = "--preview" in sys.argv

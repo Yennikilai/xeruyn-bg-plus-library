@@ -295,6 +295,27 @@
  },
  {
   "scene": "BG-G01",
+  "path": "produced/G01/BG-G01_Y06_DualScreenFanTablet_1080x1920_Candidate_v001.mp4",
+  "bytes": 1352984,
+  "sha256": "69751a3a86b8731ad4c368fc0d95308ae9935f4c7dc944d4204fd95c935b5ba3",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "本库 tools/render_g01_g04_d05.py",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "BG-G01",
   "path": "produced/G01/BG-G01_Y06_Timeline_1080x1920_Candidate_v001.mp4",
   "bytes": 1261837,
   "sha256": "a7521676a2e74780a866b8549b430e44bcaef0c4f3cd6d262cb35c49a8fc3430",
