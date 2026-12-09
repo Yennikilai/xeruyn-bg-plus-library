@@ -25,9 +25,9 @@ BASE = ["BG-A01", "BG-E01", "BG-F01", "BG-G01", "BG-G02", "BG-G03"]
 assets = [probe(p, p.parent.name, "Codex 2026-12-06 制作", BASE) for p in sorted(LOOPS.glob("*/*.mp4"))]
 assets += [probe(p, "BG-H11", "本库 tools/render_h11_rain.py", BASE + ["BG-D02"])
            for p in sorted((ROOT / "produced" / "H11").glob("*.mp4"))]
-for code in ("G05", "D01", "D08"):
+for code in ("G05", "D01", "D08", "G01", "G04", "D05"):
     mods = [m for m in BASE if not (code == "G05" and m == "BG-G03")]  # G05 屏幕替换了对话界面
-    assets += [probe(p, f"BG-{code}", "本库 tools/render_g05_d01_d08.py", mods)
+    assets += [probe(p, f"BG-{code}", "本库 tools/render_g05_d01_d08.py" if code in ("G05", "D01", "D08") else "本库 tools/render_g01_g04_d05.py", mods)
                for p in sorted((ROOT / "produced" / code).glob("*.mp4"))]
 (ROOT / "data" / "produced_assets.json").write_text(json.dumps(assets, ensure_ascii=False, indent=1), encoding="utf-8")
 

@@ -250,5 +250,68 @@
   ],
   "status": "Candidate",
   "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "BG-G01",
+  "path": "produced/G01/BG-G01_Y06_Timeline_1080x1920_Candidate_v001.mp4",
+  "bytes": 1261837,
+  "sha256": "a7521676a2e74780a866b8549b430e44bcaef0c4f3cd6d262cb35c49a8fc3430",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "本库 tools/render_g01_g04_d05.py",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "BG-G04",
+  "path": "produced/G04/BG-G04_Y06_CodeTyping_1080x1920_Candidate_v001.mp4",
+  "bytes": 1064867,
+  "sha256": "3091dd07aa8ac08064f094237652becde294706b264a8cbfb15b688679413a2b",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "本库 tools/render_g01_g04_d05.py",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
+ },
+ {
+  "scene": "BG-D05",
+  "path": "produced/D05/BG-D05_N01_FanSpin_1080x1920_Candidate_v001.mp4",
+  "bytes": 1122109,
+  "sha256": "971d750b2195db420603743fb212930f067163d8a66db8b3bf9cb97c15bae4fe",
+  "width": 1080,
+  "height": 1920,
+  "frames": 360,
+  "decode_ok": true,
+  "origin": "本库 tools/render_g01_g04_d05.py",
+  "modules_visible": [
+   "BG-A01",
+   "BG-E01",
+   "BG-F01",
+   "BG-G01",
+   "BG-G02",
+   "BG-G03"
+  ],
+  "status": "Candidate",
+  "note": "屏幕内容为示意UI，非真实录屏；源图941x1672，高于该尺寸的输出为放大"
  }
 ]
