@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-09",
+ "gpu": "RTX 5060 Ti 8GB",
+ "results": [
+  {
+   "test": "TEST-01",
+   "name": "static background PNG",
+   "tool": "ffmpeg",
+   "command": "ffmpeg -y -v error -i C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\approved_originals\\Y06_Original.png -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920 -frames:v 1 C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t01_static.png",
+   "status": "passed",
+   "seconds": 0.2,
+   "output": "tests_render/t01_static.png",
+   "bytes": 2606466,
+   "width": 1080,
+   "height": 1920,
+   "pix_fmt": "rgb24",
+   "r_frame_rate": "25/1",
+   "duration": null
+  },
+  {
+   "test": "TEST-02",
+   "name": "Three.js scene",
+   "status": "not run",
+   "reason": "three package not found in searched project folders; nothing installed"
+  },
+  {
+   "test": "TEST-03",
+   "name": "Remotion dynamic screen",
+   "tool": "Remotion",
+   "command": "node C:\\Users\\user\\AI影片剪辑\\项目文件\\demos\\remotion-batch\\node_modules\\@remotion\\cli\\remotion-cli.js render src/_bg_test_screen.jsx screen C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t03_screen.mp4",
+   "status": "passed",
+   "seconds": 12.6,
+   "output": "tests_render/t03_screen.mp4",
+   "bytes": 32252,
+   "width": 1280,
+   "height": 720,
+   "pix_fmt": "yuvj420p",
+   "r_frame_rate": "30/1",
+   "side_data_list": [
+    {}
+   ],
+   "duration": "3.000000",
+   "frames": 90
+  },
+  {
+   "test": "TEST-04",
+   "name": "Motion environment animation",
+   "status": "not run",
+   "reason": "motion package found inside motionclone but not exercised"
+  },
+  {
+   "test": "TEST-05",
+   "name": "multi-layer composite",
+   "tool": "ffmpeg",
+   "command": "ffmpeg -y -v error -loop 1 -framerate 30 -i C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t01_static.png -i C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t03_screen.mp4 -filter_complex [1:v]scale=600:-2[s];[0:v][s]overlay=240:120:shortest=1 -t 3 -pix_fmt yuv420p C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t05_composite.mp4",
+   "status": "passed",
+   "seconds": 0.7,
+   "output": "tests_render/t05_composite.mp4",
+   "bytes": 286510,
+   "width": 1080,
+   "height": 1920,
+   "pix_fmt": "yuvj420p",
+   "r_frame_rate": "25/1",
+   "duration": "3.000000",
+   "note": "rerun: first run produced 1 frame",
+   "frames": 90
+  },
+  {
+   "test": "TEST-06",
+   "name": "RGBA layer",
+   "tool": "Pillow",
+   "status": "passed",
+   "output": "tests_render/t06_rgba.png",
+   "bytes": 10817,
+   "alpha": true
+  },
+  {
+   "test": "TEST-07",
+   "name": "screen perspective placement",
+   "tool": "ffmpeg",
+   "command": "ffmpeg -y -v error -loop 1 -framerate 30 -i C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t01_static.png -i C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t03_screen.mp4 -filter_complex [1:v]format=rgba,scale=1080:1920,perspective=x0=80:y0=560:x1=560:y1=610:x2=80:y2=900:x3=560:y3=880:sense=destination:eval=init[p];[1:v]format=gray,scale=1080:1920,lut=y=255,pad=1082:1922:1:1:black,perspective=x0=80:y0=560:x1=560:y1=610:x2=80:y2=900:x3=560:y3=880:sense=destination,crop=1080:1920:0:0[m];[p][m]alphamerge[k];[0:v][k]overlay=shortest=1 -t 3 -pix_fmt yuv420p C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t07_perspective.mp4",
+   "status": "passed",
+   "seconds": 1.3,
+   "output": "tests_render/t07_perspective.mp4",
+   "bytes": 295704,
+   "width": 1080,
+   "height": 1920,
+   "pix_fmt": "yuvj420p",
+   "r_frame_rate": "25/1",
+   "duration": "3.000000",
+   "note": "rerun: first run produced 1 frame",
+   "frames": 90
+  },
+  {
+   "test": "TEST-08",
+   "name": "3s dynamic background",
+   "tool": "ffmpeg",
+   "command": "ffmpeg -y -v error -loop 1 -i C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\approved_originals\\Y06_Original.png -vf scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='1+0.0004*on':d=90:s=1080x1920:fps=30:x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2' -frames:v 90 -pix_fmt yuv420p C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t08_3s.mp4",
+   "status": "passed",
+   "seconds": 0.8,
+   "output": "tests_render/t08_3s.mp4",
+   "bytes": 762737,
+   "width": 1080,
+   "height": 1920,
+   "pix_fmt": "yuv420p",
+   "r_frame_rate": "30/1",
+   "duration": "3.000000",
+   "frames": 90
+  },
+  {
+   "test": "TEST-09",
+   "name": "Blender headless render",
+   "tool": "Blender 5.3 Cycles OptiX",
+   "command": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe -b --python-exit-code 1 --python C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\562896137899\\scratchpad\\bl.py -- C:\\Users\\user\\OneDrive\\Documents\\GitHub\\xeruyn-bg-plus-library\\BG_Plus_Creative_Scene_Library\\tests_render\\t09_blender.png",
+   "status": "passed",
+   "seconds": 3.5,
+   "output": "tests_render/t09_blender.png",
+   "bytes": 411250,
+   "width": 540,
+   "height": 960,
+   "pix_fmt": "rgba",
+   "r_frame_rate": "25/1",
+   "duration": null
+  },
+  {
+   "test": "TEST-10",
+   "name": "ComfyUI local generation",
+   "status": "not run",
+   "reason": "ComfyUI not found at checked paths"
+  }
+ ]
+}
